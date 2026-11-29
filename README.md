@@ -1,70 +1,51 @@
-# Getting Started with Create React App
+# Лабораторна робота №7 — React, компоненти та props
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Проєкт створено **Create React App**, як у методичці. Header та Image — функціональні компоненти; Content — класовий. GoodsCard отримує зображення, назву та ціну через props.
 
-## Available Scripts
+## Запуск
 
-In the project directory, you can run:
+Потрібні Node.js та npm. Перевірено з Node.js 22.14.0, npm 10.9.2.
 
-### `npm start`
+```sh
+git clone https://github.com/pahinets/fe-lab7.git
+cd fe-lab7
+npm ci
+npm start
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Відкрити http://localhost:3000.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```sh
+npm test -- --watchAll=false --runInBand
+npm run build
+```
 
-### `npm test`
+Тести: 12 перевірок компонентів, незалежних палітр, клавіатури, додавання/видалення, зміни ширини останнього зображення, меж 150–1100 px і props карток. Production-файли створюються в `build`.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Структура
 
-### `npm run build`
+- `public/index.html` — HTML-шаблон із `#root`.
+- `src/index.js`, `src/App.js` — вхід і композиція сторінки.
+- `src/components/Header.js`, `Content.js`, `Image.js`, `GoodsCard.js` — окремі компоненти.
+- `src/data/goods.js` — шість навчальних товарів з умовними цінами за 1 кг.
+- `src/assets` — локальні растрові фото та `sources.json` з атрибуцією.
+- `src/App.css`, `src/App.test.js`, `src/setupTests.js` — стилі та тести.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Біографічний текст і фотографію Львова перенесено з ЛР4. Кольори змінюються незалежно; Enter/Space підтримуються. Операції із зображеннями стосуються останнього; на вузьких екранах CSS обмежує його фактичну ширину контейнером.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Фото товарів
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Файли з Wikimedia Commons зменшено та збережено як JPEG без кадрування. Джерела й ліцензії також показано на сторінці та записано в `src/assets/sources.json`.
 
-### `npm run eject`
+| Файл | Автор | Ліцензія | Джерело |
+|---|---|---|---|
+| apple.jpg | Abhijit Tembhekar | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Red_Apple.jpg |
+| pear.jpg | Augustus Binu | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pear_DS.jpg |
+| grapes.jpg | Fir0002/Flagstaffotos | GFDL 1.2 | https://commons.wikimedia.org/wiki/File:Table_grapes_on_white.jpg |
+| orange.jpg | Evan-Amos | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Orange-Whole_%26_Split.jpg |
+| banana.jpg | Steve Hopson | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Bananas.jpg |
+| lemon.jpg | André Karwath (Aka) | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Lemon.jpg |
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## Обмеження інструментів
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Create React App застарів, але використаний відповідно до методички. `npm audit` зафіксував 29 вразливостей дерева залежностей: 9 low, 4 moderate, 16 high, 0 critical. Це не усунуто примусовою зміною `react-scripts` або заміною CRA на інший інструмент; результат audit не є перевіркою безпеки самого застосунку. Dev-сервер призначений лише для локальної навчальної роботи.

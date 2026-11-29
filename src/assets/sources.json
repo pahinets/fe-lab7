@@ -1,0 +1,50 @@
+[
+  {
+    "file": "apple.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
+    "author": "Abhijit Tembhekar",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+  },
+  {
+    "file": "pear.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Pear_DS.jpg",
+    "author": "Augustus Binu",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+  },
+  {
+    "file": "grapes.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Table_grapes_on_white.jpg",
+    "author": "Fir0002/Flagstaffotos",
+    "license": "GFDL 1.2",
+    "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+  },
+  {
+    "file": "orange.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Orange-Whole-%26-Split.jpg",
+    "author": "Evan-Amos",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+  },
+  {
+    "file": "banana.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bananas.jpg",
+    "author": "Steve Hopson",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+  },
+  {
+    "file": "lemon.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
+    "author": "André Karwath (Aka)",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
+    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+  }
+]
