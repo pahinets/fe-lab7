@@ -1,50 +1,44 @@
 [
   {
     "file": "apple.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Red_Apple.jpg",
-    "author": "Abhijit Tembhekar",
-    "license": "CC BY 2.0",
-    "license_url": "https://creativecommons.org/licenses/by/2.0/",
-    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+    "source": "https://commons.wikimedia.org/wiki/File:Apples_fruit.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Apples_fruit.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "file": "pear.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Pear_DS.jpg",
-    "author": "Augustus Binu",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Sienna_Pride_pear_Australian.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Red_Sienna_Pride_pear_Australian.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "file": "grapes.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Table_grapes_on_white.jpg",
-    "author": "Fir0002/Flagstaffotos",
-    "license": "GFDL 1.2",
-    "license_url": "https://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
-    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+    "source": "https://commons.wikimedia.org/wiki/File:Grapes_1.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Grapes_1.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "file": "orange.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Orange-Whole-%26-Split.jpg",
-    "author": "Evan-Amos",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
-    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+    "source": "https://commons.wikimedia.org/wiki/File:Sliced_orange_whitescreen.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Sliced_orange_whitescreen.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "file": "banana.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Bananas.jpg",
-    "author": "Steve Hopson",
-    "license": "CC BY-SA 2.5",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
-    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+    "source": "https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Bunch_of_bananas_on_sale.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   },
   {
     "file": "lemon.jpg",
-    "source": "https://commons.wikimedia.org/wiki/File:Lemon.jpg",
-    "author": "André Karwath (Aka)",
-    "license": "CC BY-SA 2.5",
-    "license_url": "https://creativecommons.org/licenses/by-sa/2.5/",
-    "modification": "Зменшено роздільність та збережено як JPEG; без кадрування."
+    "source": "https://commons.wikimedia.org/wiki/File:Lemon_fruit_from_USA.jpg",
+    "download_url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Lemon_fruit_from_USA.jpg",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
   }
 ]

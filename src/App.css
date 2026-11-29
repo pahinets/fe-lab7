@@ -53,8 +53,6 @@ ul.clickable { padding-left: 30px; }
 .goods-card img { display: block; width: 100%; height: 180px; object-fit: contain; }
 .goods-card h3 { color: #17566c; margin: 14px 0 6px; }
 .goods-card p { margin: 0; }
-.photo-credits { margin: 28px 0; font-size: 0.85rem; overflow-wrap: anywhere; }
-.photo-credits h3 { font-size: 1rem; }
 @media (max-width: 700px) {
   .goods-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

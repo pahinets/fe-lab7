@@ -28,7 +28,7 @@ npm test -- --watchAll=false --runInBand
 npm run build
 ```
 
-Тести: 12 перевірок компонентів, незалежних палітр, клавіатури, додавання/видалення, зміни ширини останнього зображення, меж 150–1100 px і props карток. Production-файли створюються в `build`.
+Тести: 15 перевірок компонентів, незалежних палітр, клавіатури, додавання/видалення, зміни ширини останнього зображення, меж 150–1100 px, props карток, мінімального підпису та ліцензій фото. Production-файли створюються в `build`.
 
 ## Структура
 
@@ -36,23 +36,23 @@ npm run build
 - `src/index.js`, `src/App.js` — вхід і композиція сторінки.
 - `src/components/Header.js`, `Content.js`, `Image.js`, `GoodsCard.js` — окремі компоненти.
 - `src/data/goods.js` — шість навчальних товарів з умовними цінами за 1 кг.
-- `src/assets` — локальні растрові фото та `sources.json` з атрибуцією.
+- `src/assets` — локальні растрові фото та `sources.json` з джерелами й ліцензіями.
 - `src/App.css`, `src/App.test.js`, `src/setupTests.js` — стилі та тести.
 
-Біографічний текст і фотографію Львова перенесено з ЛР4. Кольори змінюються незалежно; Enter/Space підтримуються. Операції із зображеннями стосуються останнього; на вузьких екранах CSS обмежує його фактичну ширину контейнером.
+Біографічний текст і фотографію Львова перенесено з ЛР4. Кольори змінюються незалежно; Enter/Space підтримуються. Операції із зображеннями стосуються останнього; підпис має вигляд «Розмір зображення: 700px». На вузьких екранах CSS обмежує фактичну ширину контейнером.
 
 ## Фото товарів
 
-Файли з Wikimedia Commons зменшено та збережено як JPEG без кадрування. Джерела й ліцензії також показано на сторінці та записано в `src/assets/sources.json`.
+Усі шість фото товарів замінено на CC0: зазначення авторства не є умовою використання. Нижнього блоку з підписами на сторінці немає. Джерела збережено в `src/assets/sources.json`; умови CC0: https://creativecommons.org/publicdomain/zero/1.0/.
 
-| Файл | Автор | Ліцензія | Джерело |
-|---|---|---|---|
-| apple.jpg | Abhijit Tembhekar | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Red_Apple.jpg |
-| pear.jpg | Augustus Binu | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Pear_DS.jpg |
-| grapes.jpg | Fir0002/Flagstaffotos | GFDL 1.2 | https://commons.wikimedia.org/wiki/File:Table_grapes_on_white.jpg |
-| orange.jpg | Evan-Amos | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Orange-Whole_%26_Split.jpg |
-| banana.jpg | Steve Hopson | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Bananas.jpg |
-| lemon.jpg | André Karwath (Aka) | CC BY-SA 2.5 | https://commons.wikimedia.org/wiki/File:Lemon.jpg |
+| Файл | Джерело |
+|---|---|
+| apple.jpg | https://commons.wikimedia.org/wiki/File:Apples_fruit.jpg |
+| pear.jpg | https://commons.wikimedia.org/wiki/File:Red_Sienna_Pride_pear_Australian.jpg |
+| grapes.jpg | https://commons.wikimedia.org/wiki/File:Grapes_1.jpg |
+| orange.jpg | https://commons.wikimedia.org/wiki/File:Sliced_orange_whitescreen.jpg |
+| banana.jpg | https://commons.wikimedia.org/wiki/File:Bunch_of_bananas_on_sale.jpg |
+| lemon.jpg | https://commons.wikimedia.org/wiki/File:Lemon_fruit_from_USA.jpg |
 
 ## Обмеження інструментів
 

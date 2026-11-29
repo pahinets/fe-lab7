@@ -1,6 +1,7 @@
 import React from 'react';
 import { fireEvent, render, screen, within } from '@testing-library/react';
 import App from './App';
+import photoSources from './assets/sources.json';
 
 // Missing coursework components fail assertions before implementation.
 const load = (path) => {
@@ -32,6 +33,35 @@ test('App renders the biography and both coursework tasks', () => {
   expect(screen.getByRole('heading', { name: 'Галерея товарів' })).toBeInTheDocument();
   expect(cityImages()).toHaveLength(1);
   expect(cityImages()[0]).toHaveAttribute('width', '700');
+});
+
+test('the page has no photo credits footer or processing note', () => {
+  render(<App />);
+  expect(screen.queryByRole('heading', { name: 'Автори фотографій товарів' })).not.toBeInTheDocument();
+  expect(screen.queryByText('Фото зменшено та збережено як JPEG без кадрування.')).not.toBeInTheDocument();
+});
+
+test('image status shows only the current last image size', () => {
+  render(<App />);
+  const status = screen.getByRole('status');
+  expect(status).toHaveTextContent(/^Розмір зображення: 700px$/);
+  click('Додати');
+  click('Збільшити');
+  expect(status).toHaveTextContent(/^Розмір зображення: 750px$/);
+  click('Видалити');
+  expect(status).toHaveTextContent(/^Розмір зображення: 700px$/);
+  click('Видалити');
+  expect(status).toHaveTextContent(/^Зображень немає\.$/);
+  click('Додати');
+  expect(status).toHaveTextContent(/^Розмір зображення: 700px$/);
+});
+
+test('all six replacement product photos permit use without attribution', () => {
+  expect(photoSources).toHaveLength(6);
+  photoSources.forEach((source) => {
+    expect(source.license).toBe('CC0');
+    expect(source.license_url).toBe('https://creativecommons.org/publicdomain/zero/1.0/');
+  });
 });
 
 test('the hobby heading alternates the two original palettes independently', () => {

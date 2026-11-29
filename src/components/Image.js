@@ -46,9 +46,9 @@ function Image() {
       <p role="status" className="image-status">
         {images.length === 0
           ? 'Зображень немає.'
-          : `Зображень: ${images.length}. Задана ширина останнього: ${
+          : `Розмір зображення: ${
             images[images.length - 1].width
-          } px (на вузькому екрані обмежується контейнером).`}
+          }px`}
       </p>
     </section>
   );

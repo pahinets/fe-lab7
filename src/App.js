@@ -4,7 +4,6 @@ import Content from './components/Content';
 import Image from './components/Image';
 import GoodsCard from './components/GoodsCard';
 import goods from './data/goods';
-import sources from './assets/sources.json';
 
 function App() {
   return (
@@ -24,18 +23,6 @@ function App() {
               name={item.name} price={item.price} />
           ))}
         </div>
-        <footer className="photo-credits">
-          <h3>Автори фотографій товарів</h3>
-          <ul>
-            {sources.map((source) => (
-              <li key={source.file}>
-                <a href={source.source}>{source.file}</a> — {source.author};
-                {' '}<a href={source.license_url}>{source.license}</a>.
-              </li>
-            ))}
-          </ul>
-          <p>Фото зменшено та збережено як JPEG без кадрування.</p>
-        </footer>
       </section>
     </main>
   );
