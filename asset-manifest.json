@@ -1,20 +1,20 @@
 {
   "files": {
-    "main.css": "/fe-lab7/static/css/main.61321a05.css",
-    "main.js": "/fe-lab7/static/js/main.3826bbeb.js",
-    "static/media/banana.jpg": "/fe-lab7/static/media/banana.7e31b7944bbcd539c342.jpg",
-    "static/media/apple.jpg": "/fe-lab7/static/media/apple.457a8ceed99735a0124b.jpg",
-    "static/media/lemon.jpg": "/fe-lab7/static/media/lemon.ce0684247749a8d7cecc.jpg",
-    "static/media/orange.jpg": "/fe-lab7/static/media/orange.e7e15fdbbb6dc0083777.jpg",
-    "static/media/grapes.jpg": "/fe-lab7/static/media/grapes.df9baade929d503a2665.jpg",
-    "static/media/pear.jpg": "/fe-lab7/static/media/pear.33d2664fd9c6bd1a7af7.jpg",
+    "main.css": "/fe-lab7/static/css/main.c0cf15ef.css",
+    "main.js": "/fe-lab7/static/js/main.785f6830.js",
+    "static/media/lemon.jpg": "/fe-lab7/static/media/lemon.72935903904c4831329f.jpg",
+    "static/media/grapes.jpg": "/fe-lab7/static/media/grapes.6aa78c5c17c88aeaf6b8.jpg",
+    "static/media/banana.jpg": "/fe-lab7/static/media/banana.47fa38be2582eca838bf.jpg",
+    "static/media/pear.jpg": "/fe-lab7/static/media/pear.c827631c510cc2f57f06.jpg",
+    "static/media/apple.jpg": "/fe-lab7/static/media/apple.7c25bd8cf0a49666e7bd.jpg",
+    "static/media/orange.jpg": "/fe-lab7/static/media/orange.2ad06fce5fd03840b140.jpg",
     "static/media/lviv.jpg": "/fe-lab7/static/media/lviv.de233d4aea29042e5f84.jpg",
     "index.html": "/fe-lab7/index.html",
-    "main.61321a05.css.map": "/fe-lab7/static/css/main.61321a05.css.map",
-    "main.3826bbeb.js.map": "/fe-lab7/static/js/main.3826bbeb.js.map"
+    "main.c0cf15ef.css.map": "/fe-lab7/static/css/main.c0cf15ef.css.map",
+    "main.785f6830.js.map": "/fe-lab7/static/js/main.785f6830.js.map"
   },
   "entrypoints": [
-    "static/css/main.61321a05.css",
-    "static/js/main.3826bbeb.js"
+    "static/css/main.c0cf15ef.css",
+    "static/js/main.785f6830.js"
   ]
 }
